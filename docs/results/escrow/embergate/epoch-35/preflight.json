@@ -1,0 +1,26 @@
+{
+  "verifier": "encore-verifier/0.1.0",
+  "mode": "secret",
+  "game": "embergate",
+  "epoch": 35,
+  "pkg_sha256": "6208eee3d50f83a914ffe6344ffda931c2b63bc452557f8a2fe8b4c19d9befd8",
+  "sealed_key_sha256": "d817b3ba5efd4e98489cfb05b0a7ac270bd0eeed430d4e34f8e751be76126866",
+  "root": "70cf11ea7156de6599243ee59819da3c02660c10cddfbdc65efcc9bf0385bc42",
+  "core_sha256": "49ff0c57f10f24b9091eae3bd218b28a642d581f698871f6b3c65b7effa9cb62",
+  "seed": "fb937378c727c7390e320ec1fb4369a3cb391b0d1c6cf2897366e2235cf7c3f2",
+  "checks": {
+    "app_id": true,
+    "pkg_sha256": true,
+    "key_binding": true,
+    "decrypt": true,
+    "core_sha256": true,
+    "root": true,
+    "states_served": true,
+    "conservation": true
+  },
+  "sampled": 1,
+  "trades_applied": 0,
+  "transcript_sha256": "ba5d005d684b9cf6638d4a512bc208a8fdc43241fa64a1bd563155fef2882682",
+  "pass": true,
+  "error": null
+}
