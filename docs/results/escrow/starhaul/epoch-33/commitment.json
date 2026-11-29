@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "game": "starhaul",
+  "epoch": 33,
+  "predecessor": "starhaul.encroe.testnet",
+  "path": "encroe/starhaul/1",
+  "domain_id": 2,
+  "ckd_pk": "bls12381g2:xeYho48G2Sr9oJz4gw9sLGZGspeeKpHZvMDAwWvoNTRnVMFJH96GxX98TT2MRhTtsot1wcGR1Ti2Xh8PCsbYJ2enbLNdJXDvTYSK8aTE3nJ5NZXU7Kt1F6mFtReWs5pR4kj",
+  "app_id": "a40d6aab9eecbf5ffe883bc564610c778a64f80d35e96ba7c05370227cbd0c9e",
+  "sealed_key": {
+    "u": "8f8f8006c4c60006df277bcd4cf741e1d185119da7db2ef0472c9777954c9d7d2e899c7eda04d45d8a2884f411648c740c0817408bc0706ef2b2b5026b9c3d715148bd88f95ea3d0aa783037c2fb7bab74fe3535e0829082fe1f7dd0be62234d",
+    "v": "66de2cd49bb483f3cd158e7948a0a7bf2c1442973a59f87c8b2ed7e37d6e776f"
+  },
+  "pkg_sha256": "ba20d6e494b296ef9a56af70a270d725477879c3e6cdfd7f0427de72920dcb46",
+  "root": "456ac8322eb3cd21a3f05dfba82bef9fc4ca4495488bbdd04eaa0eb2d748ad04",
+  "core_sha256": "f8a50a172e7da0c34c64c08443194d9e737da720749d31b775ada99ad64c463e",
+  "players": 1
+}
