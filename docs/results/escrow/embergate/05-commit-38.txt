@@ -1,0 +1,51 @@
+├  Unsigned transaction:
+│    signer_id:    encore-pub-6b4dad.testnet
+│    receiver_id:  encroe-embergate.testnet
+│    actions:
+│       -- function call:      
+│                       method name:  commit
+│                       args:         {
+│                                       "commitment": {
+│                                         "app_id": "0cd11e504723619ec5ac514dcbb493505fc1aa17ae44a273ffd66986980fb628",
+│                                         "ckd_pk": "bls12381g2:xeYho48G2Sr9oJz4gw9sLGZGspeeKpHZvMDAwWvoNTRnVMFJH96GxX98TT2MRhTtsot1wcGR1Ti2Xh8PCsbYJ2enbLNdJXDvTYSK8aTE3nJ5NZXU7Kt1F6mFtReWs5pR4kj",
+│                                         "core_sha256": "49ff0c57f10f24b9091eae3bd218b28a642d581f698871f6b3c65b7effa9cb62",
+│                                         "epoch": 38,
+│                                         "game": "embergate",
+│                                         "pkg_sha256": "24716fa96716177d2c9f248541be2e42df20d10987f2c0bd084fadc3ef30f826",
+│                                         "players": 2,
+│                                         "root": "aaa2db1cd206841ff81a294228b0b946316a9281858e11ae45a0711f0652daaf",
+│                                         "sealed_u": "8494ab99f369abf3e5445bcea9e6b1ae03d122040e3980c0c96c75397d106ceacb0fc23310e5e8ffd6abf54b0d5d1bb81910fe362b8b69e052942f20fc0a2eb62983f94900be4e86f62e1dcb6e689e8f8d67bfb2bdc472137bde103ea4f84ae2",
+│                                         "sealed_v": "becd2dcd4e17627c60d42cb757b4d8fc39104a847ed8de1d85bbf1f1b3d10f46"
+│                                       }
+│                                     }
+│                       gas:          50.0 Tgas
+│                       deposit:      0 NEAR
+│     
+├  Your transaction was signed successfully.
+│    Public key: ed25519:454aDeGXb1XDHWKwZTgFS5w75hmdQVyBW1PMn7XAWW8X
+│    Signature:  ed25519:5BVUJqZtt2QqT5MXgG81FRY9whRzD7JKoykhaz17ywTjuAh6f5cab59WWaabFp8BH2ywuRfydjvxibwydMHvSCUY
+│     
+├  Transaction Execution Info:
+│    Gas used: 10.6 Tgas
+│    Transaction fee: 0.0010335870386217 NEAR
+│    Transaction ID: 89JWgzeUpwxziD5sAJR8ZLRWq9nL8bgrxVuV26gvS6MU
+│    To see the transaction in the transaction explorer, please open this url in your browser:
+│    https://explorer.testnet.near.org/transactions/89JWgzeUpwxziD5sAJR8ZLRWq9nL8bgrxVuV26gvS6MU
+│     
+├  Function execution logs:
+│    Logs [encroe-embergate.testnet]:   No logs
+│    Logs [encore-pub-6b4dad.testnet]:   No logs
+│     
+├  Function execution return value:
+│    Empty return value
+│     
+
+
+The "commit" call to <encroe-embergate.testnet> on behalf of <encore-pub-6b4dad.testnet> succeeded.
+
+
+
+
+Here is your console command if you need to script it or re-run:
+    /home/runner/work/Encroe/Encroe/node_modules/near-cli-rs/node_modules/.bin_real/near contract call-function as-transaction encroe-embergate.testnet commit json-args '{"commitment": {"game": "embergate", "epoch": 38, "ckd_pk": "bls12381g2:xeYho48G2Sr9oJz4gw9sLGZGspeeKpHZvMDAwWvoNTRnVMFJH96GxX98TT2MRhTtsot1wcGR1Ti2Xh8PCsbYJ2enbLNdJXDvTYSK8aTE3nJ5NZXU7Kt1F6mFtReWs5pR4kj", "app_id": "0cd11e504723619ec5ac514dcbb493505fc1aa17ae44a273ffd66986980fb628", "pkg_sha256": "24716fa96716177d2c9f248541be2e42df20d10987f2c0bd084fadc3ef30f826", "root": "aaa2db1cd206841ff81a294228b0b946316a9281858e11ae45a0711f0652daaf", "core_sha256": "49ff0c57f10f24b9091eae3bd218b28a642d581f698871f6b3c65b7effa9cb62", "players": 2, "sealed_u": "8494ab99f369abf3e5445bcea9e6b1ae03d122040e3980c0c96c75397d106ceacb0fc23310e5e8ffd6abf54b0d5d1bb81910fe362b8b69e052942f20fc0a2eb62983f94900be4e86f62e1dcb6e689e8f8d67bfb2bdc472137bde103ea4f84ae2", "sealed_v": "becd2dcd4e17627c60d42cb757b4d8fc39104a847ed8de1d85bbf1f1b3d10f46"}}' prepaid-gas '50.0 Tgas' attached-deposit '0 NEAR' sign-as encore-pub-6b4dad.testnet network-config testnet sign-with-legacy-keychain send
+
