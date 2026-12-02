@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "game": "neon-city",
+  "epoch": 3,
+  "predecessor": "neon-city.encroe.testnet",
+  "path": "encroe/neon-city/1",
+  "domain_id": 2,
+  "ckd_pk": "bls12381g2:xeYho48G2Sr9oJz4gw9sLGZGspeeKpHZvMDAwWvoNTRnVMFJH96GxX98TT2MRhTtsot1wcGR1Ti2Xh8PCsbYJ2enbLNdJXDvTYSK8aTE3nJ5NZXU7Kt1F6mFtReWs5pR4kj",
+  "app_id": "787b5e986e4d86845f1185f83f10237c4daaf2a131ab8d1bea59fc50f0395d71",
+  "sealed_key": {
+    "u": "ac1fbd22e4636fb459a909005c72f5c1e915df6e714da87d4bc5323dcc3e383073a9fb3ab370163a947d8f8908682ccb08671ed891354b0194b4d6478ff90d1e1e446499983ecd08bc49964ce07b10b3207f68dc6a513abef5104a266b44ddad",
+    "v": "b0b3b22d040b1711e22df977cfbb938a6e06a61971d3c63cce25cee4b51592b6"
+  },
+  "pkg_sha256": "a501bf2080105c14be42c73fbf955df8241bdd5038d48e1272ae70dd30559f85",
+  "root": "f491b6d06619a27e6b1f0b6efcbb5de4c259d380953cae2fd292a50c611f69eb",
+  "core_sha256": "3f4a1e626aa6fc2e819aaaf5e3ee718e0e6307de87d47c895a93addb336bb3d2",
+  "players": 1
+}

@@ -1,0 +1,51 @@
+├  Unsigned transaction:
+│    signer_id:    encore-pub-6b4dad.testnet
+│    receiver_id:  matchday.encroe.testnet
+│    actions:
+│       -- function call:      
+│                       method name:  commit
+│                       args:         {
+│                                       "commitment": {
+│                                         "app_id": "fc3743543beb920f5430a80ed67ba1793a841e09c33b57a177968cf9b4656fd6",
+│                                         "ckd_pk": "bls12381g2:xeYho48G2Sr9oJz4gw9sLGZGspeeKpHZvMDAwWvoNTRnVMFJH96GxX98TT2MRhTtsot1wcGR1Ti2Xh8PCsbYJ2enbLNdJXDvTYSK8aTE3nJ5NZXU7Kt1F6mFtReWs5pR4kj",
+│                                         "core_sha256": "f149751774f754b956636225c79d294494e1b5dc2c523867eeb2d5b3f96dba4a",
+│                                         "epoch": 35,
+│                                         "game": "matchday",
+│                                         "pkg_sha256": "cde80b04a7fcc4ced061475630d1db8dd2c51330a91f67cf754aa030d2b2a020",
+│                                         "players": 2,
+│                                         "root": "03566fc98f2bb748f13ee32e6e138810c87327b248609e98d573a656dd3c1fc4",
+│                                         "sealed_u": "b01dc4752ed85b15ff3476a939f74a13dc764272fb52e3f38376cc2c34e644b36169bc4c86b59495fa54451c647e127b08800db1e7da3e793bd240bb4a553b526f6f104b51328afcef6e78e3083818268fc33b88f21b434c50c2fa9424973a32",
+│                                         "sealed_v": "2a0c44e57607781d61a2daa2f5bc61f751397954bf5a4e3017cedf119555eb31"
+│                                       }
+│                                     }
+│                       gas:          50.0 Tgas
+│                       deposit:      0 NEAR
+│     
+├  Your transaction was signed successfully.
+│    Public key: ed25519:454aDeGXb1XDHWKwZTgFS5w75hmdQVyBW1PMn7XAWW8X
+│    Signature:  ed25519:ubJpT92d2mWDypvsiztLzSqDN32VUbDvNSucAXisFaN31mQsmrDzj9txXFsLHRWbwWjZmwK9tPRhGDFm1SjnTK5
+│     
+├  Transaction Execution Info:
+│    Gas used: 10.3 Tgas
+│    Transaction fee: 0.0010040252437386 NEAR
+│    Transaction ID: Bb81iqq52spxNRtrGPaCtcx6btSQajkxi6nwB8RTf4PP
+│    To see the transaction in the transaction explorer, please open this url in your browser:
+│    https://explorer.testnet.near.org/transactions/Bb81iqq52spxNRtrGPaCtcx6btSQajkxi6nwB8RTf4PP
+│     
+├  Function execution logs:
+│    Logs [matchday.encroe.testnet]:   No logs
+│    Logs [encore-pub-6b4dad.testnet]:   No logs
+│     
+├  Function execution return value:
+│    Empty return value
+│     
+
+
+The "commit" call to <matchday.encroe.testnet> on behalf of <encore-pub-6b4dad.testnet> succeeded.
+
+
+
+
+Here is your console command if you need to script it or re-run:
+    /home/runner/work/Encroe/Encroe/node_modules/near-cli-rs/node_modules/.bin_real/near contract call-function as-transaction matchday.encroe.testnet commit json-args '{"commitment": {"game": "matchday", "epoch": 35, "ckd_pk": "bls12381g2:xeYho48G2Sr9oJz4gw9sLGZGspeeKpHZvMDAwWvoNTRnVMFJH96GxX98TT2MRhTtsot1wcGR1Ti2Xh8PCsbYJ2enbLNdJXDvTYSK8aTE3nJ5NZXU7Kt1F6mFtReWs5pR4kj", "app_id": "fc3743543beb920f5430a80ed67ba1793a841e09c33b57a177968cf9b4656fd6", "pkg_sha256": "cde80b04a7fcc4ced061475630d1db8dd2c51330a91f67cf754aa030d2b2a020", "root": "03566fc98f2bb748f13ee32e6e138810c87327b248609e98d573a656dd3c1fc4", "core_sha256": "f149751774f754b956636225c79d294494e1b5dc2c523867eeb2d5b3f96dba4a", "players": 2, "sealed_u": "b01dc4752ed85b15ff3476a939f74a13dc764272fb52e3f38376cc2c34e644b36169bc4c86b59495fa54451c647e127b08800db1e7da3e793bd240bb4a553b526f6f104b51328afcef6e78e3083818268fc33b88f21b434c50c2fa9424973a32", "sealed_v": "2a0c44e57607781d61a2daa2f5bc61f751397954bf5a4e3017cedf119555eb31"}}' prepaid-gas '50.0 Tgas' attached-deposit '0 NEAR' sign-as encore-pub-6b4dad.testnet network-config testnet sign-with-legacy-keychain send
+
