@@ -1,0 +1,26 @@
+{
+  "verifier": "encore-verifier/0.1.0",
+  "mode": "secret",
+  "game": "neon-city",
+  "epoch": 4,
+  "pkg_sha256": "c2c3ceb9bafeea047683c795a14cffca6e3bc3c892446ce887035981d08d5590",
+  "sealed_key_sha256": "6e2d400f55bd7329612f05f03c9eb3342cc3a9dfd7e8462cc5ab66c32cdb52ce",
+  "root": "5f5b06653a5f7bbfd8b94c13e776ba54dff5e29aa1ec1d8bbae8be696d25adc5",
+  "core_sha256": "3f4a1e626aa6fc2e819aaaf5e3ee718e0e6307de87d47c895a93addb336bb3d2",
+  "seed": "4a788ce07b7a6c6494ba2a970fa24dd332f0ea4ac777ade1bad189afa8e551a5",
+  "checks": {
+    "app_id": true,
+    "pkg_sha256": true,
+    "key_binding": true,
+    "decrypt": true,
+    "core_sha256": true,
+    "root": true,
+    "states_served": true,
+    "conservation": true
+  },
+  "sampled": 1,
+  "trades_applied": 0,
+  "transcript_sha256": "7a3c2dfe975317b37572f48b9b66a0197b8d498904b84c98fff42aef984c8707",
+  "pass": true,
+  "error": null
+}
