@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "game": "embergate",
+  "epoch": 43,
+  "predecessor": "encroe-embergate.testnet",
+  "path": "encroe/embergate/1",
+  "domain_id": 2,
+  "ckd_pk": "bls12381g2:xeYho48G2Sr9oJz4gw9sLGZGspeeKpHZvMDAwWvoNTRnVMFJH96GxX98TT2MRhTtsot1wcGR1Ti2Xh8PCsbYJ2enbLNdJXDvTYSK8aTE3nJ5NZXU7Kt1F6mFtReWs5pR4kj",
+  "app_id": "0cd11e504723619ec5ac514dcbb493505fc1aa17ae44a273ffd66986980fb628",
+  "sealed_key": {
+    "u": "b98a43c22c4bb4fd752b3aca1acaf4fee6512d3e6a615d7d28486c7e2bd658e59453fa16cac2b1dd28e39c1d55e6a3df0c3002a9e817cb34e78479400cac8a327341aa9eaa9c83593377edc66876c519d3fc637f196399b76676a9ffb0ba30f7",
+    "v": "41d7e7a135d94d26d6fd79a7eab9b1756ccdb6009ae7863126e0deb6ab9987b2"
+  },
+  "pkg_sha256": "91a10a4aa3e52acca5d38326a8f139854aa469ff74809a4a33425bf5523b8070",
+  "root": "6d6005e4976106dea6773b59d036e30ed9ff0f72a0e958447bee7080b186f76a",
+  "core_sha256": "49ff0c57f10f24b9091eae3bd218b28a642d581f698871f6b3c65b7effa9cb62",
+  "players": 4
+}
