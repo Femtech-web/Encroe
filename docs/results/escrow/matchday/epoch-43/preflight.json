@@ -1,0 +1,26 @@
+{
+  "verifier": "encore-verifier/0.1.0",
+  "mode": "secret",
+  "game": "matchday",
+  "epoch": 43,
+  "pkg_sha256": "9048a81178433753831c133a6d8dfe1279e1cc8ebe5e9b3bc28dd520ffcbdb70",
+  "sealed_key_sha256": "bf060b539543df03bd0bb33e811e8cc05b2a89027235274528fa761c2c55ec4c",
+  "root": "718d8481c7bcb65461c0b04c68162ca922f3bc136a6becea881a86a7a5f39fec",
+  "core_sha256": "f149751774f754b956636225c79d294494e1b5dc2c523867eeb2d5b3f96dba4a",
+  "seed": "9b44268f89497814312b66afbd39fa4fd9a6592447993db1af267adace209f7e",
+  "checks": {
+    "app_id": true,
+    "pkg_sha256": true,
+    "key_binding": true,
+    "decrypt": true,
+    "core_sha256": true,
+    "root": true,
+    "states_served": true,
+    "conservation": true
+  },
+  "sampled": 3,
+  "trades_applied": 7,
+  "transcript_sha256": "84b1b88a83625eadaf3d550969c5b21c7feec6a5d33a85b5f683c819910bf9e2",
+  "pass": true,
+  "error": null
+}
