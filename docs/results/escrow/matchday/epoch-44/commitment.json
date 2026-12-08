@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "game": "matchday",
+  "epoch": 44,
+  "predecessor": "matchday.encroe.testnet",
+  "path": "encroe/matchday/1",
+  "domain_id": 2,
+  "ckd_pk": "bls12381g2:xeYho48G2Sr9oJz4gw9sLGZGspeeKpHZvMDAwWvoNTRnVMFJH96GxX98TT2MRhTtsot1wcGR1Ti2Xh8PCsbYJ2enbLNdJXDvTYSK8aTE3nJ5NZXU7Kt1F6mFtReWs5pR4kj",
+  "app_id": "fc3743543beb920f5430a80ed67ba1793a841e09c33b57a177968cf9b4656fd6",
+  "sealed_key": {
+    "u": "83e5eb12df821d1999f87fbe05d9544be7cbc95f4b8068c68db96412469df20f68ef2c04c070866493b49d100a7503af0ef57bbbae99d2a45d8d8bdaca5c18ff3f474256e6b89651d3688f3aa515f7d508a1c83101bdf63ee3ba6fbd9025a31e",
+    "v": "7a196f939eb62348e056a1ed50a43421c154dc65a1eba01901231d74f697fa64"
+  },
+  "pkg_sha256": "cbbda0f7a2be825b6ea5166c16f7baba73ab75128500e3cfb81097cf286255f6",
+  "root": "936532720ef487856ceb0e1c46770b8d9b21a180ade5935db62a43bc18875931",
+  "core_sha256": "f149751774f754b956636225c79d294494e1b5dc2c523867eeb2d5b3f96dba4a",
+  "players": 3
+}
