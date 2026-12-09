@@ -1,0 +1,54 @@
+├  Unsigned transaction:
+│    signer_id:    encore-pub-6b4dad.testnet
+│    receiver_id:  starhaul.encroe.testnet
+│    actions:
+│       -- function call:      
+│                       method name:  commit
+│                       args:         {
+│                                       "commitment": {
+│                                         "app_id": "a40d6aab9eecbf5ffe883bc564610c778a64f80d35e96ba7c05370227cbd0c9e",
+│                                         "ckd_pk": "bls12381g2:xeYho48G2Sr9oJz4gw9sLGZGspeeKpHZvMDAwWvoNTRnVMFJH96GxX98TT2MRhTtsot1wcGR1Ti2Xh8PCsbYJ2enbLNdJXDvTYSK8aTE3nJ5NZXU7Kt1F6mFtReWs5pR4kj",
+│                                         "core_sha256": "f8a50a172e7da0c34c64c08443194d9e737da720749d31b775ada99ad64c463e",
+│                                         "epoch": 47,
+│                                         "game": "starhaul",
+│                                         "pkg_sha256": "f8b3f82bb4a46982d5233db25443a2bda1c50becebee4265b116a905b6410484",
+│                                         "players": 1,
+│                                         "root": "e31e1da6c67391f1a574114e9a7aecc60dcaa787413808e38de259afe42170af",
+│                                         "sealed_u": "9179d0f2fc0f014067de242751b9a085e704fefb8064299cd9e86172c63367957ea26488ddb754cf351baddbe7ba038605218c9997c560f087bcad4332f6b50c2b19329c2e2cde4b1dbffd3d32ae1eacec6678dd9d4bc58ea30d946328e29689",
+│                                         "sealed_v": "438d171cc0a473d20c2cacd47f50ead645dda0585251101dc4d18dc2ab0bc1c2"
+│                                       }
+│                                     }
+│                       gas:          50.0 Tgas
+│                       deposit:      0 NEAR
+│     
+├  Your transaction was signed successfully.
+│    Public key: ed25519:454aDeGXb1XDHWKwZTgFS5w75hmdQVyBW1PMn7XAWW8X
+│    Signature:  ed25519:3XtN2sw135Auqbvj48JMj4eqvp5JeBwyN2LNeaWUUestrkRWqHvgqfauHM2HyhmS6PACGNUVBBapYAZSo7xqw5Pj
+│     
+├  Transaction Execution Info:
+│    Gas used: 10.3 Tgas
+│    Transaction fee: 0.0010040527941804 NEAR
+│    Transaction ID: AeuzgjbhqndRNfGN2ftFrUtzHxNYezfBdJdra5XmPuXQ
+│    To see the transaction in the transaction explorer, please open this url in your browser:
+│    https://explorer.testnet.near.org/transactions/AeuzgjbhqndRNfGN2ftFrUtzHxNYezfBdJdra5XmPuXQ
+│     
+├  Function execution logs:
+│    Logs [starhaul.encroe.testnet]:   No logs
+│    Logs [encore-pub-6b4dad.testnet]:   No logs
+│     
+├  Function execution return value:
+│    Empty return value
+│     
+
+
+The "commit" call to <starhaul.encroe.testnet> on behalf of <encore-pub-6b4dad.testnet> succeeded.
+
+
+
+
+Here is your console command if you need to script it or re-run:
+    /home/runner/work/Encroe/Encroe/node_modules/near-cli-rs/node_modules/.bin_real/near contract call-function as-transaction starhaul.encroe.testnet commit json-args '{"commitment": {"game": "starhaul", "epoch": 47, "ckd_pk": "bls12381g2:xeYho48G2Sr9oJz4gw9sLGZGspeeKpHZvMDAwWvoNTRnVMFJH96GxX98TT2MRhTtsot1wcGR1Ti2Xh8PCsbYJ2enbLNdJXDvTYSK8aTE3nJ5NZXU7Kt1F6mFtReWs5pR4kj", "app_id": "a40d6aab9eecbf5ffe883bc564610c778a64f80d35e96ba7c05370227cbd0c9e", "pkg_sha256": "f8b3f82bb4a46982d5233db25443a2bda1c50becebee4265b116a905b6410484", "root": "e31e1da6c67391f1a574114e9a7aecc60dcaa787413808e38de259afe42170af", "core_sha256": "f8a50a172e7da0c34c64c08443194d9e737da720749d31b775ada99ad64c463e", "players": 1, "sealed_u": "9179d0f2fc0f014067de242751b9a085e704fefb8064299cd9e86172c63367957ea26488ddb754cf351baddbe7ba038605218c9997c560f087bcad4332f6b50c2b19329c2e2cde4b1dbffd3d32ae1eacec6678dd9d4bc58ea30d946328e29689", "sealed_v": "438d171cc0a473d20c2cacd47f50ead645dda0585251101dc4d18dc2ab0bc1c2"}}' prepaid-gas '50.0 Tgas' attached-deposit '0 NEAR' sign-as encore-pub-6b4dad.testnet network-config testnet sign-with-legacy-keychain send
+
+
+`near` CLI has a new update available 0.31.1 →  0.32.0
+To update `near` CLI use: /home/runner/work/Encroe/Encroe/node_modules/near-cli-rs/node_modules/.bin_real/near extensions self-update
