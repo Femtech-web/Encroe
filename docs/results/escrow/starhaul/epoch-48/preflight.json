@@ -1,0 +1,26 @@
+{
+  "verifier": "encore-verifier/0.1.0",
+  "mode": "secret",
+  "game": "starhaul",
+  "epoch": 48,
+  "pkg_sha256": "afc8dbf3b833a4431b17e7783a2c8f37f2ce19cf4d338ff3aca7d83a8c18f0ba",
+  "sealed_key_sha256": "08ebc18ed38d883e00ade2e25fa871876bfc65fe56c927d4120f0ab94b619111",
+  "root": "678f77fe3bc9058228e92579cbfbf4078c4453443e3435fb217adfe814cec638",
+  "core_sha256": "f8a50a172e7da0c34c64c08443194d9e737da720749d31b775ada99ad64c463e",
+  "seed": "d4603e9c0bfe9cc2e9cdd8724d692e536247fda709b3d12358fa8be8c12423aa",
+  "checks": {
+    "app_id": true,
+    "pkg_sha256": true,
+    "key_binding": true,
+    "decrypt": true,
+    "core_sha256": true,
+    "root": true,
+    "states_served": true,
+    "conservation": true
+  },
+  "sampled": 1,
+  "trades_applied": 0,
+  "transcript_sha256": "b698a06e270f91578faed065bca855ced961e3a48b06196d6fa6af09ffca42f6",
+  "pass": true,
+  "error": null
+}
