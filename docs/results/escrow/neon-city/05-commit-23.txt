@@ -1,0 +1,54 @@
+├  Unsigned transaction:
+│    signer_id:    encore-pub-6b4dad.testnet
+│    receiver_id:  neon-city.encroe.testnet
+│    actions:
+│       -- function call:      
+│                       method name:  commit
+│                       args:         {
+│                                       "commitment": {
+│                                         "app_id": "787b5e986e4d86845f1185f83f10237c4daaf2a131ab8d1bea59fc50f0395d71",
+│                                         "ckd_pk": "bls12381g2:xeYho48G2Sr9oJz4gw9sLGZGspeeKpHZvMDAwWvoNTRnVMFJH96GxX98TT2MRhTtsot1wcGR1Ti2Xh8PCsbYJ2enbLNdJXDvTYSK8aTE3nJ5NZXU7Kt1F6mFtReWs5pR4kj",
+│                                         "core_sha256": "3f4a1e626aa6fc2e819aaaf5e3ee718e0e6307de87d47c895a93addb336bb3d2",
+│                                         "epoch": 23,
+│                                         "game": "neon-city",
+│                                         "pkg_sha256": "4920fadc66880b22a71e8fd6abfbe6ac2811e89a6ef441909126051e9c7003a4",
+│                                         "players": 2,
+│                                         "root": "2c1b08649e8bb66590244f7d9dca87a7856be3abdcefba2d679140b5c4737448",
+│                                         "sealed_u": "aa89145019777116c6fbf219e1d1202bf5ae878826caf234be5479576e9d086ad906e7537201aa8bccfb6c482006e9f50a43b5a985c32f766140709d03e20e2b7550423eb75992f9fd443736ccfaed6d39180277decc8d2df31a5d520c94603f",
+│                                         "sealed_v": "45814dc0ff04ff6731a20bb315e3236e69ad3e058f828e11205a46c4a19e2c1b"
+│                                       }
+│                                     }
+│                       gas:          50.0 Tgas
+│                       deposit:      0 NEAR
+│     
+├  Your transaction was signed successfully.
+│    Public key: ed25519:454aDeGXb1XDHWKwZTgFS5w75hmdQVyBW1PMn7XAWW8X
+│    Signature:  ed25519:2qfGgsWqzV4BRV3gfnHRzggkEMd3nb7GSoUZt5MMHQ24ZxtQXChgcjcDvG4k8n3o2MydYNjzb6skuuB9vAVKXVzc
+│     
+├  Transaction Execution Info:
+│    Gas used: 9.0 Tgas
+│    Transaction fee: 0.0008725739651535 NEAR
+│    Transaction ID: GEkCufYN7oSRvwBT4bpWf6WiFW3j7GcnxFd5Rwp9f1GQ
+│    To see the transaction in the transaction explorer, please open this url in your browser:
+│    https://explorer.testnet.near.org/transactions/GEkCufYN7oSRvwBT4bpWf6WiFW3j7GcnxFd5Rwp9f1GQ
+│     
+├  Function execution logs:
+│    Logs [neon-city.encroe.testnet]:   No logs
+│    Logs [encore-pub-6b4dad.testnet]:   No logs
+│     
+├  Function execution return value:
+│    Empty return value
+│     
+
+
+The "commit" call to <neon-city.encroe.testnet> on behalf of <encore-pub-6b4dad.testnet> succeeded.
+
+
+
+
+Here is your console command if you need to script it or re-run:
+    /home/runner/work/Encroe/Encroe/node_modules/near-cli-rs/node_modules/.bin_real/near contract call-function as-transaction neon-city.encroe.testnet commit json-args '{"commitment": {"game": "neon-city", "epoch": 23, "ckd_pk": "bls12381g2:xeYho48G2Sr9oJz4gw9sLGZGspeeKpHZvMDAwWvoNTRnVMFJH96GxX98TT2MRhTtsot1wcGR1Ti2Xh8PCsbYJ2enbLNdJXDvTYSK8aTE3nJ5NZXU7Kt1F6mFtReWs5pR4kj", "app_id": "787b5e986e4d86845f1185f83f10237c4daaf2a131ab8d1bea59fc50f0395d71", "pkg_sha256": "4920fadc66880b22a71e8fd6abfbe6ac2811e89a6ef441909126051e9c7003a4", "root": "2c1b08649e8bb66590244f7d9dca87a7856be3abdcefba2d679140b5c4737448", "core_sha256": "3f4a1e626aa6fc2e819aaaf5e3ee718e0e6307de87d47c895a93addb336bb3d2", "players": 2, "sealed_u": "aa89145019777116c6fbf219e1d1202bf5ae878826caf234be5479576e9d086ad906e7537201aa8bccfb6c482006e9f50a43b5a985c32f766140709d03e20e2b7550423eb75992f9fd443736ccfaed6d39180277decc8d2df31a5d520c94603f", "sealed_v": "45814dc0ff04ff6731a20bb315e3236e69ad3e058f828e11205a46c4a19e2c1b"}}' prepaid-gas '50.0 Tgas' attached-deposit '0 NEAR' sign-as encore-pub-6b4dad.testnet network-config testnet sign-with-legacy-keychain send
+
+
+`near` CLI has a new update available 0.31.1 →  0.32.0
+To update `near` CLI use: /home/runner/work/Encroe/Encroe/node_modules/near-cli-rs/node_modules/.bin_real/near extensions self-update
